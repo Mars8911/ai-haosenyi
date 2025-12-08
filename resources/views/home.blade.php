@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--<< Header Area >>-->
+<head>
+    <!-- 基本設定 -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="好森逸行銷科技">
+    <meta name="description" content="好森逸行銷科技有限公司，專注於客製化網站設計、APP 開發、AI 商業應用與軟體開發。我們結合前端、後端與 AI 技術，為企業打造專屬的數位解決方案，協助提升效率與競爭力。">
+    <title>好森逸行銷科技 - AI商務開發、客製化網站、APP開發、軟體開發公司</title>
+    <link rel="canonical" href="https://www.haosenyi.com/">
+    <link rel="shortcut icon" href="@img('favicon.svg')">
+
+    <!-- Open Graph (Facebook / LINE / LinkedIn) -->
+    <meta property="og:title" content="好森逸行銷科技 - 客製化網站、APP開發、AI商業應用">
+    <meta property="og:description" content="專業團隊提供網站設計、APP 開發、AI 整合與軟體開發服務，協助企業打造高效數位解決方案。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.haosenyi.com/">
+    <meta property="og:site_name" content="好森逸行銷科技">
+    <meta property="og:image" content="https://www.haosenyi.com/assets/img/new/og-image.jpg?v=5">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="好森逸行銷科技｜網站設計、APP 開發、AI 商業應用">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="好森逸行銷科技 - 客製化網站、APP開發、AI商業應用">
+    <meta name="twitter:description" content="網站設計、APP 開發、AI 整合，專業軟體開發公司。">
+    <meta name="twitter:image" content="https://www.haosenyi.com/assets/img/og-image.jpg?v=2">
+    <meta name="twitter:image:alt" content="好森逸行銷科技｜網站設計、APP 開發、AI 商業應用">
+
+    <!-- CSS -->
+    @css('bootstrap.min.css')
+    @css('font-awesome.css')
+    @css('animate.css')
+    @css('magnific-popup.css')
+    @css('meanmenu.css')
+    @css('jquery-ui.css')
+    @css('swiper-bundle.min.css')
+    @css('nice-select.css')
+    @css('main.css?v=20250930')
+    @css('style.css?v=20250930')
+
+  </head>
+
+
+<body>
+
+    <!-- Back To Top Start -->
+    <div class="scroll-up">
+        <svg class="scroll-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+
+    <!-- 讀取切換 Start -->
+    <div id="preloader" class="preloader">
+        <div class="animation-preloader">
+            <div class="spinner">
+            </div>
+            <div class="txt-loading">
+                <span data-text-preloader="H" class="letters-loading">
+                    H
+                </span>
+                <span data-text-preloader="A" class="letters-loading">
+                    A
+                </span>
+                <span data-text-preloader="O" class="letters-loading">
+                    O
+                </span>
+                <span data-text-preloader="S" class="letters-loading">
+                    S
+                </span>
+                <span data-text-preloader="E" class="letters-loading">
+                    E
+                </span>
+                <span data-text-preloader="N" class="letters-loading">
+                    N
+                </span>
+                <span data-text-preloader="Y" class="letters-loading">
+                    Y
+                </span>
+                <span data-text-preloader="I" class="letters-loading">
+                    I
+                </span>
+            </div>
+            <p class="text-center">Loading..</p>
+        </div>
+        <div class="loader">
+            <div class="row">
+                <div class="col-3 loader-section section-left">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-left">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-right">
+                    <div class="bg"></div>
+                </div>
+                <div class="col-3 loader-section section-right">
+                    <div class="bg"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mouse-cursor cursor-outer"></div>
+    <div class="mouse-cursor cursor-inner"></div>
+
+    <!-- 手機縮排資訊 Area Start -->
+    <div class="fix-area">
+        <div class="offcanvas__info">
+            <div class="offcanvas__wrapper">
+                <div class="offcanvas__content">
+                    <div class="offcanvas__top mb-5 d-flex justify-content-between align-items-center">
+                        <div class="offcanvas__logo">
+                            <a href="index.html">
+                                <img src="@img('new/logo-haosenyi.png')" alt="logo-img" class="img-fluid w-sm-auto">
+                            </a>
+                        </div>
+                        <div class="offcanvas__close">
+                            <button>
+                                <i class="fas fa-times"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <p class="text d-none d-xl-block">
+                        好森逸行銷科技
+                    </p>
+                    <div class="mobile-menu fix mb-3"></div>
+                    <div class="offcanvas__contact">
+                        <h4>您可透過這樣 聯繫我們</h4>
+                        <ul>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon">
+                                    <i class="fal fa-map-marker-alt"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="#">221新北市汐止區新台五路一段97號27樓之7</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-envelope"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="mailto:info@azent.com"><span
+                                            class="mailto:info@example.com">haosenyi@gmail.com</span></a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="fal fa-clock"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a target="_blank" href="#">週一至週五, 10:00 - 18:00</a>
+                                </div>
+                            </li>
+                            <li class="d-flex align-items-center">
+                                <div class="offcanvas__contact-icon mr-15">
+                                    <i class="far fa-phone"></i>
+                                </div>
+                                <div class="offcanvas__contact-text">
+                                    <a href="tel:+11002345909">(02)7753-8598</a>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="header-button mt-4">
+                            <a href="https://lin.ee/hiexw6MF" class="theme-btn" target="_blank">
+                                線上洽詢
+                            </a>
+                        </div>
+                        <div class="social-icon d-flex align-items-center">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offcanvas__overlay"></div>
+    <div class="page-wrapper">
+        <!-- top 公司資訊 Start -->
+        <div class="topbar">
+            <div class="container">
+                <div class="topbar-inner d-flex align-items-center justify-content-between">
+                    <ul>
+                        <li>
+                            <i class="fal fa-phone-alt"></i>
+                            <a href="">(02) 7753-8598 </a>
+                        </li>
+                        <li>
+                            <i class="fal fa-map-marker-alt"></i>
+                            <a href="">新北市汐止區新台五路1段97號27樓</a>
+                        </li>
+                        <li>
+                            <i class="far fa-clock"></i>
+                            <a href="">週一至週五 10:00 - 18:00</a>
+                        </li>
+                    </ul><!-- /.topbar__info -->
+                    <div class="social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+
+                </div><!-- /.topbar__inner -->
+            </div><!-- /.container -->
+        </div>
+
+        <!--Ｐ Header Section Start -->
+        <header>
+            <div id="header-sticky" class="header-1">
+                <div class="container">
+                    <div class="mega-menu-wrapper">
+                        <div class="header-main ">
+                            <div class="header-left">
+                                <div class="logo">
+                                    <a href="index.html" class="header-logo">
+                                        <img src="@img('new/logo-haosenyi.png')" alt="logo-img"
+                                            class="img-fluid  w-sm-auto">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="header-right">
+                                <div class="mean__menu-wrapper">
+                                    <div class="main-menu">
+                                        <nav id="mobile-menu">
+                                            <ul>
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="index.html">
+                                                        首頁
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="#" class="border-none">
+                                                        首頁
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="services.html">
+                                                        服務核心
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="services.html" class="border-none">
+                                                        服務核心
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="web-dev.html">
+                                                        客製網站
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="web-dev.html" class="border-none">
+                                                        客製網站
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="app-dev.html">
+                                                        APP開發
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="app-dev.html" class="border-none">
+                                                        APP開發
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="ai-dev.html">
+                                                        AI商業應用
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="ai-dev.html" class="border-none">
+                                                        AI商業應用
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="tech-article.html">
+                                                        科技文章
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="tech-article.html" class="border-none">
+                                                        科技文章
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                                <li class="has-dropdown active menu-thumb">
+                                                    <a href="contact.html">
+                                                        聯繫我們
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL -->
+                                                <li class="has-dropdown active d-xl-none">
+                                                    <a href="contact.html" class="border-none">
+                                                        聯繫我們
+                                                        <i class="fas fa-angle-down"></i>
+                                                    </a>
+                                                </li>
+                                                <!-- MODEL END-->
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                                <div class="header-button  d-none d-sm-block">
+                                    <a href="https://lin.ee/hiexw6MF" class="theme-btn black-btn" target="_blank">
+                                        線上諮詢
+                                    </a>
+                                </div>
+                                <div class="header__hamburger d-xl-none my-auto">
+                                    <div class="sidebar__toggle">
+                                        <i class="fas fa-bars"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Hero Section Start -->
+        <section class="hero-wrapper hero-1 mx-xl-5">
+            <div class="shape">
+                <img class="shape-1" src="@img('new/world.png')" alt="world">
+            </div>
+            <div class="hero-bg bg-cover" style="background-image: url('{{ asset('img/new/hero-1-1-bg.png') }}');">
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-6 col-md-12 col-12">
+                        <div class="hero-content pe-xl-3 text-lg-start text-center tp-play-up">
+                            <h1>
+                                我們不只做網站與APP、<br>還有AI商務開發
+                            </h1>
+                            <p>我們提供從網站客製化、APP開發 結合 AI
+                                智能應用的完整服務，協助中小企業以最低成本實現數位化轉型，快速拓展商機，減少人力成本。
+
+                            </p>
+                            <div class="feedback d-flex mt-xl-5">
+                                <div class="infu">
+                                    <a href="/web-dev.html" class="theme-btn">客製化 網站</a>
+                                </div>
+                                <div class="infu">
+                                    <a href="app-dev.html" class="theme-btn">APP 雙平台開發</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-6 col-md-12 col-12  wow fadeInUp" data-wow-delay="300ms">
+                        <div class="hero-image">
+                            <img src="@img('new/Banner.png')" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 服務項目 Section Start -->
+        <section class="features-wrapper features-1">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-3 col-lg-6 col-md-6 col-12 wow fadeInUp" data-wow-delay="600ms">
+                        <div class="single-feature-item">
+                            <div class="icon">
+                                <i class="flaticon-cms"></i>
+                            </div>
+                            <h4><a href="ai-dev.html">AI 商務應用<br>AI Business Application</a></h4>
+                            <p class="text-justify ">讓 AI 成為您企業的成長引擎整合， AI 智能客服、AI 行銷與資料分析，提升客戶體驗與營運效率。</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i>AI 客服/銷售助理</li>
+                                <li><i class="fas fa-check-circle"></i>智能推薦銷售系統</li>
+                                <li><i class="fas fa-check-circle"></i>AI 行銷分析與優化</li>
+                                <li><i class="fas fa-check-circle"></i>自動回覆與內容生成</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 col-12 wow fadeInUp" data-wow-delay="200ms">
+                        <div class="single-feature-item">
+                            <div class="icon">
+                                <i class="flaticon-web-development"></i>
+                            </div>
+                            <h4><a href="web-dev.html"> Ai 網站開發 <br>Website Developmentt</a></h4>
+                            <p class="text-justify ">我們提供響應式設計、量身打造專業品牌與電商官網，協助企業建立高效形象網站。</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i>網站客製化設計</li>
+                                <li><i class="fas fa-check-circle"></i>電商購物車系統</li>
+                                <li><i class="fas fa-check-circle"></i>響應式行動裝置支援</li>
+                                <li><i class="fas fa-check-circle"></i>SEO 優化與後台管理</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 col-12 wow fadeInUp" data-wow-delay="800ms">
+                        <div class="single-feature-item">
+                            <div class="icon">
+                                <i class="flaticon-expert-system"></i>
+                            </div>
+                            <h4><a href="ai-dev.html">AI 系統自動化<br> System Automation</a></h4>
+                            <p class="text-justify ">整合平台流程，自動化營運效率串接網站、APP、Line、CRM、三方金流 等，打造高效自動化營運系統。</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i>API 跨平台系統串接</li>
+                                <li><i class="fas fa-check-circle"></i>客戶關係與訂單整合</li>
+                                <li><i class="fas fa-check-circle"></i>Line自動化回覆流程</li>
+                                <li><i class="fas fa-check-circle"></i>ERP / POS / 金流串接服務</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-xl-3 col-lg-6 col-md-6 col-12 wow fadeInUp" data-wow-delay="400ms">
+                        <div class="single-feature-item">
+                            <div class="icon">
+                                <i class="flaticon-mobile-app"></i>
+                            </div>
+                            <h4><a href="app-dev.html">APP 開發<br>App Development</a></h4>
+                            <p class="text-justify ">從構想到上架，全方位 APP 解決方案，開發iOS/Android 跨平台 App客製化服務、完成打造您的商務。</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i>客製化 APP開發</li>
+                                <li><i class="fas fa-check-circle"></i>會員系統與登入驗證</li>
+                                <li><i class="fas fa-check-circle"></i>推播通知與行銷功能</li>
+                                <li><i class="fas fa-check-circle"></i>後台管理與數據分析</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+          <!-- 打造 AI公司服務-->
+          <section class="about-wrapper about-1 section-padding">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-xl-7 col-lg-12 col-md-12 col-12 wow fadeInLeft" data-wow-delay="300ms">
+                        <div class="about-images">
+                            <!-- <a href="https://www.youtube.com/watch?v=h9MbznbxlLc" class="icon video-popup"><i
+                                    class="fas fa-play"></i></a> -->
+                            <div class="image-1">
+                                <img src="@img('new/ai-about-1.jpg')" alt="img">
+                            </div>
+                            <div class="image-2">
+                                <img src="@img('new/ai-about.jpg')" alt="img">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-5 col-lg-12 col-md-12 col-12 wow fadeInRight" data-wow-delay="300ms">
+                        <div class="about-content mt-4 ms-xxl-4">
+                            <div class="section-title">
+                                <div class="sub-title"><span>
+                                        AI Business Applications</span></div>
+                                <h2 class="split-text right">AI 轉型時代，搶先您的 AI 商機
+                                </h2>
+                            </div>
+                            <p>結合網站、APP 與 AI 工具，協助企業打造智慧化營運模式，提升效率、降低成本，推動商務全面升級。</p>
+                            <ul>
+                                <li><i class="fas fa-check-circle"></i>低成本高效益：以合理價格導入 AI，自動化日常流程
+                                </li>
+                                <li><i class="fas fa-check-circle"></i>彈性擴充：隨企業成長，系統可逐步升級與擴展
+                                </li>
+                                <li><i class="fas fa-check-circle"></i>全通路整合：網站、APP 與雲端平台一站式串接
+                                </li>
+                                <li><i class="fas fa-check-circle"></i>即時數據分析：協助中小企業快速做出經營決策
+                                </li>
+                                <li><i class="fas fa-check-circle"></i>智慧化自動預約：整合 AI 排程，提升服務效率、降低爽約率
+                                </li>
+                                <li><i class="fas fa-check-circle"></i>行銷自動化：AI 協助分群、投放廣告與生成文案，降低行銷成本
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+     <!-- APP Service 開發服務 -->
+        <section class="service-wrapper service-1 section-bg section-padding">
+            <div class="shapes">
+                <img class="shape-1" src="@img('new/shape-1.png')" alt="">
+                <img class="shape-2" src="@img('new/world.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="service-inner">
+                    <div class="row">
+                        <div class="col-xl-7 col-lg-6 col-md-12 col-12  wow fadeInLeft" data-wow-delay="300ms">
+                            <div class="countbox">
+                                <h3><span class="count">10</span>＋</h3>
+                                <p>年開發經驗</p>
+                            </div>
+                            <div class="section-title mt-4">
+                                <h2 class="split-text left">我們提供高品質的 APP 開發服務，助你打造專屬行動應用</h2>
+                            </div>
+                        </div>
+                        <div class="col-xl-5 col-lg-6 col-md-12 col-12  wow fadeInRight" data-wow-delay="300ms">
+                            <div class="title">
+                                <h3>我們專注於開發直覺、穩定且高效的行動應用程式。從 UI/UX 設計到跨平台整合，無論是新創團隊還是企業升級，都能提供完整的 APP 開發解決方案。
+                                </h3>
+                            </div>
+                            <div class="progress-items">
+                                <div class="progress">
+                                    <div class="progress-value count-bar" data-percent="100%"></div>
+                                </div>
+                                <div class="point">
+                                    <p>UI/UX 設計與使用者體驗　</p>
+                                    <span>100%</span>
+                                </div>
+                            </div>
+                            <div class="progress-items">
+                                <div class="progress">
+                                    <div class="progress-value count-bar" data-percent="100%"></div>
+                                </div>
+                                <div class="point">
+                                    <p>跨平台開發（iOS / Android）</p>
+                                    <span>100%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mt-4">
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-12  wow fadeInUp" data-wow-delay="200ms">
+                            <div class="single-service-item ">
+                                <div class="shape">
+                                    <img class="shape-3" src="@img('new/shape-1.png')" alt="">
+                                    <img class="shape-4" src="@img('new/shape-2.png')" alt="">
+                                </div>
+                                <div class="image">
+                                    <img src="@img('new/uiDesign.jpg')" alt="ui/ux">
+                                </div>
+                                <div class="content">
+                                    <div class="icon"><i class="flaticon-graphic-design"></i></div>
+                                    <h4><a href="#">UI/UX 設計</a></h4>
+                                    <p>打造流暢直覺的使用者體驗，提升產品價值，創造視覺與操作的完美平衡。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-12  wow fadeInUp" data-wow-delay="400ms">
+                            <div class="single-service-item">
+                                <div class="shape">
+                                    <img class="shape-3" src="@img('service/shape-1.png')" alt="">
+                                    <img class="shape-4" src="@img('service/shape-2.png')" alt="">
+                                </div>
+                                <div class="image">
+                                    <img src="@img('new/app_dev.jpg')" alt="app_dev">
+                                </div>
+                                <div class="content">
+                                    <div class="icon"><i class="flaticon-mobile-app"></i></div>
+                                    <h4><a href="#">雙平台開發</a></h4>
+                                    <p>一次開發，同時支援 iOS 與 Android
+                                        透過高效能框架打造流暢體驗並降低成本。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-4 col-md-6 col-12  wow fadeInUp" data-wow-delay="600ms">
+                            <div class="single-service-item">
+                                <div class="shape">
+                                    <img class="shape-3" src="@img('service/shape-1.png')" alt="">
+                                    <img class="shape-4" src="@img('service/shape-2.png')" alt="">
+                                </div>
+                                <div class="image">
+                                    <img src="@img('new/business_dev.jpg')" alt="business_dev">
+                                </div>
+                                <div class="content">
+                                    <div class="icon"><i class="flaticon-vector"></i></div>
+                                    <h4><a href="#">商業邏輯開發</a></h4>
+                                    <p>專注於核心流程與邏輯設計，讓您的系統運作精準無誤，支援企業成長。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APP 開發服務 -->
+        <section class="about-wrapper about-2 mx-xl-5 section-padding pt-0">
+            <div class="bg-image bg-cover" style="background-image: url({{ asset('img/new/01-bg.png') }});"></div>
+            <div class="container">
+                <div class="about-content wow fadeInUp" data-wow-delay="300ms">
+                    <div class="section-title text-center">
+                        <div class="sub-title sub-title2"><span class="text-white">APP Commercial Development</span>
+                        </div>
+                        <h2 class="text-white split-text right">在這個講求效率的時代，我們為企業量身打造智慧 APP，從後端商業邏輯到前端使用者體驗，全面支援您的業務成長。
+                        </h2>
+                    </div>
+                    <p class="text-center">跨平台開發，一次開發，同時支援 iOS 與 Android
+                        透過高效能框架打造流暢體驗並降低成本。
+                    </p>
+                    <div class="infu text-center d-flex align-items-center justify-content-center">
+                        <a href="https://lin.ee/hiexw6MF" target="_blank" class="theme-btn">線上洽詢需求</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 網站開發服務-->
+        <section class="choose-us-wrapper choose-us-1 section-padding pb-xl-0">
+            <div class="shape">
+                <img src="@img('new/world.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-xl-6 col-lg-12 col-md-12">
+                        <div class="choose-us-images wow fadeInLeft" data-wow-delay="300ms">
+                            <img src="@img('new/web-dev.png')" alt="">
+                            <div class="shape-img">
+                                <img src="@img('new/shape-22.png')" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-6 col-lg-8 col-md-12 mt-5 pt-4 wow fadeInRight" data-wow-delay="300ms">
+                        <div class="choose-us-content ms-xl-4 ps-xl-1">
+                            <div class="section-title">
+                                <div class="sub-title"><span>WHY CHOOSE US</span>
+                                </div>
+                                <h2 class="split-text right">為您的事業打造專屬網站開發
+                                </h2>
+                            </div>
+                            <p class="mt-4 pe-xl-5 me-xl-3 text-center text-md-start">我們專注於企業級網站開發，結合
+                                高效能架構、SEO優化、AI整合，協助企業在數位時代中脫穎而出。
+                                從前端設計到後端商業邏輯，為您量身打造專屬解決方案。
+                            </p>
+                            <div class="icon-box d-flex mt-4 pt-3 text-center text-md-start">
+                                <div class="single-icon-box">
+                                    <div class="icon"><i class="flaticon-world"></i></div>
+                                    <h4>全方位網站開發</h4>
+                                    <p>從企業官網、電商平台到會員系統，滿足各類需求。</p>
+                                </div>
+                                <div class="single-icon-box">
+                                    <div class="icon"><i class="flaticon-medal-1"></i></div>
+                                    <h4>高效能架構</h4>
+                                    <p>採用 Laravel、Vue、React 等主流技術，確保系統穩定與擴展性。</p>
+                                </div>
+                            </div>
+                            <div class="count-box">
+                                <div class="single-count">
+                                    <h2><span class="count">100</span>%</h2>
+                                    <p>客戶滿意度</p>
+                                </div>
+                                <div class="single-count">
+                                    <h2><span class="count">1000</span>+</h2>
+                                    <p>完成專案數</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 接案流程 Start -->
+        <section class="process-wrapper process-1 section-padding bg-cover"
+            style="background-image: url({{ asset('img/new/process-bg.jpg') }});">
+            <div class="shape">
+                <img class="shape-1" src="@img('new/shape-1.png')" alt="">
+                <img class="shape-2" src="@img('new/shape-2.png')" alt="">
+                <img class="shape-3" src="@img('new/shape-3.png')" alt="">
+                <img class="shape-4 d-none d-xxl-block" src="@img('new/shape-4.png')" alt="">
+                <img class="shape-5 d-none d-xxl-block" src="@img('new/shape-5.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="sub-title sub-title2"><span class="text-white">Streamline Your IT Solutions in Just 3
+                            Steps</span>
+                    </div>
+                    <h2 class="text-white  split-text left">簡單 3 步驟，打造專屬 IT 解決方案</h2>
+                </div>
+                <div class="process-items d-grid justify-content-between">
+                    <div class="single-process-item text-center mt-xxl-5 pt-xxl-4 wow fadeInUp" data-wow-delay="200ms">
+                        <div class="icon">01</div>
+                        <div class="image">
+                            <img src="@img('new/step1.jpg')" alt="需求了解">
+                        </div>
+                        <h4>需求了解</h4>
+                        <p>與客戶深入討論專案需求，釐清目標、功能與預算，確認專案方向。</p>
+                    </div>
+                    <div class="single-process-item text-center wow fadeInUp" data-wow-delay="400ms">
+                        <div class="icon">02</div>
+                        <div class="image">
+                            <img src="@img('new/step2.jpg')" alt="啟動專案">
+                        </div>
+                        <h4>啟動專案</h4>
+                        <p>根據需求規劃進度與架構，進行設計、開發與測試，確保符合期待。</p>
+                    </div>
+                    <div class="single-process-item text-center mt-xxl-5 pt-xxl-4 wow fadeInUp" data-wow-delay="600ms">
+                        <div class="icon">03</div>
+                        <div class="image">
+                            <img src="@img('new/step3.jpg')" alt="驗收與優化">
+                        </div>
+                        <h4>驗收與優化</h4>
+                        <p>完成交付後協助上線，並提供維護與優化服務，讓專案持續創造價值。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 成功案例 Start -->
+        <section class="case-study-wrapper case-study-1 section-bg section-padding">
+            <div class="shape">
+                <img class="shape-1" src="@img('new/shape-6.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="section-title-area">
+                    <div class="section-title ">
+                        <div class="sub-title"><span>Successful Case Studies</span>
+                        </div>
+                        <h2 class="split-text eft">成功案例分享</h2>
+                    </div>
+                    <p class="text-center text-md-start">
+                        從網站和APP設計到系統開發，我們協助不同產業解決挑戰並加速成長，
+                        <br> 透過專業技術，幫助企業提升效率、擴大市場、增加營收。
+                    </p>
+                </div>
+            </div>
+            <div class="case-study-inner mt-5">
+                <div class="swiper caseStudy">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="single-case-item  wow fadeInUp" data-wow-delay="200ms">
+                                <div class="image">
+                                    <img src="@img('new/geil.png')" alt="geil">
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between">
+                                    <div class="title">
+                                        <span class="text-info">企業品牌網站</span>
+                                        <h4><a href="https://geilmemory.com/" target="_blank">GEIL 友懋科技</a></h4>
+                                    </div>
+                                    <a href="https://geilmemory.com/" class="icon" target="_blank"><i
+                                            class="far fa-long-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="single-case-item  wow fadeInUp" data-wow-delay="400ms">
+                                <div class="image">
+                                    <img src="@img('new/masi.png')" alt="masi">
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between">
+                                    <div class="title">
+                                        <span class="text-info">企業品牌網站</span>
+                                        <h4><a href="https://www.mcsi.com.tw/" target="_blank">Masi 技成科技</a></h4>
+                                    </div>
+                                    <a href="https://www.mcsi.com.tw/" target="_blank" class="icon"><i
+                                            class="far fa-long-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="single-case-item  wow fadeInUp" data-wow-delay="600ms">
+                                <div class="image">
+                                    <img src="@img('new/74ounce.png')" alt="74ounce">
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between">
+                                    <div class="title">
+                                        <span class="text-info">電商購物車網站</span>
+                                        <h4><a href="https://www.74oz.com.tw/" target="_blank">74 OUNCE</a></h4>
+                                    </div>
+                                    <a href="https://www.74oz.com.tw/" target="_blank" class="icon"><i
+                                            class="far fa-long-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="single-case-item  wow fadeInUp" data-wow-delay="600ms">
+                                <div class="image">
+                                    <img src="@img('new/ema.png')" alt="醫美聯購">
+                                </div>
+                                <div class="content d-flex align-items-center justify-content-between">
+                                    <div class="title">
+                                        <span class="text-info">APP 平台</span>
+                                        <h4><a href="#">醫美聯購平台</a></h4>
+                                    </div>
+                                    <a href="#" class="icon"><i class="far fa-long-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-dot mt-5 pt-5 border-style center">
+                        <div class="dot"></div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+           <!-- 服務表單 -->
+           <section class="contact-us-wrapper contact-us-2 section-padding">
+            <div class="shape">
+                <img class="shape-1" src="@img('shape/shape-21.png')" alt="">
+                <img class="shape-2" src="@img('shape/shape-11.png')" alt="">
+                <img class="shape-3" src="@img('shape/shape-22.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="sub-title"><span>AI商務服務</span>
+                    </div>
+                    <h2>開始你的AI商務之旅</h2>
+                </div>
+                <div class="contact-us-inner">
+                    <div class="row g-5">
+                        <div class="col-xl-6 col-lg-12 col-md-12 pe-xl-0 wow fadeInLeft" data-wow-delay="300ms" style="visibility: visible; animation-delay: 300ms;">
+                            <div class="contact-left">
+                                <form action="#" id="contact-form" method="POST">
+                                    <div class="row g-4">
+                                        <div class="col-lg-6 pe-0 wow fadeInUp" data-wow-delay=".2" style="visibility: visible;">
+                                            <span>姓名（必填）</span>
+                                            <div class="form-clt">
+                                                <input type="text" name="name" placeholder="聯絡窗口">
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6 pe-0 wow fadeInUp" data-wow-delay=".6" style="visibility: visible;">
+                                            <span>公司或品牌名稱（選填）</span>
+                                            <div class="form-clt">
+                                                <input type="text" name="name" placeholder="請輸入公司或品牌名稱">
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-12 pe-0 wow fadeInUp" data-wow-delay=".4" style="visibility: visible;">
+                                            <span>電子郵件（必填）</span>
+                                            <div class="form-clt">
+                                                <input type="email" name="email" placeholder="請輸入電子郵件">
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6 pe-0 wow fadeInUp" data-wow-delay=".2" style="visibility: visible;">
+                                            <span>電話號碼（必填）</span>
+                                            <div class="form-clt">
+                                                <input type="text" name="name" placeholder="請輸入電話號碼">
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6 pe-0 wow fadeInUp" data-wow-delay=".6" style="visibility: visible;">
+                                            <span>Line ID（選填）</span>
+                                            <div class="form-clt">
+                                                <input type="text" name="phone" placeholder="請輸入Line ID">
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                                <div class="categories mt-4 pt-3">
+                                    <span class="fw-semibold">您企業或產品類型</span>
+                                    <span class="text-muted small ms-2">(可複選)</span>
+                                    <hr class="border-primary opacity-75" style="border-width: 2px; margin: 0.75rem 0;">
+                                    <!-- 四個主要類別以 2x2 方式排列 -->
+                                    <div class="row g-4 mt-2">
+                                        <!-- A. 網站相關 -->
+                                        <div class="col-lg-6">
+                                            <div class="category-group border rounded p-3 h-100">
+                                                <h6 class="fw-bold mb-3">A. 網站相關</h6>
+                                                <div class="checked-box-items d-flex flex-column gap-2">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="website-ecommerce" id="check-website-ecommerce" name="business_type[]">
+                                                        <label class="form-check-label" for="check-website-ecommerce">
+                                                            電商品牌 / 網路商店
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="website-corporate" id="check-website-corporate" name="business_type[]">
+                                                        <label class="form-check-label" for="check-website-corporate">
+                                                            企業官網 / 形象網站
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="website-content" id="check-website-content" name="business_type[]">
+                                                        <label class="form-check-label" for="check-website-content">
+                                                            資訊內容型網站 (媒體、文章系統)
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- B. App / 軟體服務 (SaaS) -->
+                                        <div class="col-lg-6">
+                                            <div class="category-group border rounded p-3 h-100">
+                                                <h6 class="fw-bold mb-3">B. App / 軟體服務 (SaaS)</h6>
+                                                <div class="checked-box-items d-flex flex-column gap-2">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="app-development" id="check-app-development" name="business_type[]">
+                                                        <label class="form-check-label" for="check-app-development">
+                                                            App 開發 (iOS / Android / Flutter)
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="saas-product" id="check-saas-product" name="business_type[]">
+                                                        <label class="form-check-label" for="check-saas-product">
+                                                            SaaS 產品開發
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="internal-system" id="check-internal-system" name="business_type[]">
+                                                        <label class="form-check-label" for="check-internal-system">
+                                                            內部管理系統 / CRM / ERP
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- C. AI 與自動化 -->
+                                        <div class="col-lg-6">
+                                            <div class="category-group border rounded p-3 h-100">
+                                                <h6 class="fw-bold mb-3">C. AI 與自動化</h6>
+                                                <div class="checked-box-items d-flex flex-column gap-2">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="ai-customer-service" id="check-ai-customer-service" name="business_type[]">
+                                                        <label class="form-check-label" for="check-ai-customer-service">
+                                                            AI 客服 (GPT / LangChain)
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="ai-automation" id="check-ai-automation" name="business_type[]">
+                                                        <label class="form-check-label" for="check-ai-automation">
+                                                            AI 商務流程自動化 (n8n)
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="ai-marketing" id="check-ai-marketing" name="business_type[]">
+                                                        <label class="form-check-label" for="check-ai-marketing">
+                                                            AI 行銷分析
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <!-- D. 其他 -->
+                                        <div class="col-lg-6">
+                                            <div class="category-group border rounded p-3 h-100">
+                                                <h6 class="fw-bold mb-3">D. 其他</h6>
+                                                <div class="checked-box-items d-flex flex-column gap-2">
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="ui-ux-design" id="check-ui-ux-design" name="business_type[]">
+                                                        <label class="form-check-label" for="check-ui-ux-design">
+                                                            UI/UX 設計
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="brand-marketing" id="check-brand-marketing" name="business_type[]">
+                                                        <label class="form-check-label" for="check-brand-marketing">
+                                                            品牌整合行銷
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="content-seo" id="check-content-seo" name="business_type[]">
+                                                        <label class="form-check-label" for="check-content-seo">
+                                                            內容製作 / SEO / 電商拍攝
+                                                        </label>
+                                                    </div>
+                                                    <div class="form-check">
+                                                        <input class="form-check-input" type="checkbox" value="other" id="check-other" name="business_type[]">
+                                                        <label class="form-check-label" for="check-other">
+                                                            其他 (填寫)
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-6 col-lg-12 col-md-12 wow fadeInRight" data-wow-delay="300ms" style="visibility: visible; animation-delay: 300ms;">
+                            <div class="contact-right ps-xl-5 ms-xl-3">
+
+                            <span class="fw-semibold">您需要的服務內容</span>
+                            <small class="text-muted d-block mb-2">(可複選)</small>
+                            <hr class="border-primary opacity-75" style="border-width: 2px; margin: 0.75rem 0;">
+                            <div class="checked-box-items mt-2">
+                                <!-- A/B 區：左右兩欄 -->
+                                <div class="row mb-3">
+                                    <!-- A. 網站類 - 左欄 -->
+                                    <div class="col-6">
+                                        <strong class="d-block mb-2 text-primary">A. 網站類</strong>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="custom-website" id="service-custom-website">
+                                            <label class="form-check-label" for="service-custom-website">
+                                                客製化企業官網設計/開發
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ecommerce-system" id="service-ecommerce-system">
+                                            <label class="form-check-label" for="service-ecommerce-system">
+                                                電商購物車網站
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="member-backend" id="service-member-backend">
+                                            <label class="form-check-label" for="service-member-backend">
+                                                登入會員、後台商務系統
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- B. App 類 - 右欄 -->
+                                    <div class="col-6">
+                                        <strong class="d-block mb-2 text-primary">B. App 類</strong>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="app-flutter" id="service-app-flutter">
+                                            <label class="form-check-label" for="service-app-flutter">
+                                                App 設計與商務開發
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="api-backend" id="service-api-backend">
+                                            <label class="form-check-label" for="service-api-backend">
+                                                API 購物車系統
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- C/D 區：左右兩欄 -->
+                                <div class="row mb-3">
+                                    <!-- C. AI 系統 - 左欄 -->
+                                    <div class="col-6">
+                                        <strong class="d-block mb-2 text-primary">C. AI 系統</strong>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ai-sales-service" id="service-ai-sales-service">
+                                            <label class="form-check-label" for="service-ai-sales-service">
+                                                AI 銷售客服
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ai-automation" id="service-ai-automation">
+                                            <label class="form-check-label" for="service-ai-automation">
+                                                AI 自動化流程
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ai-reports" id="service-ai-reports">
+                                            <label class="form-check-label" for="service-ai-reports">
+                                                AI 報表 / 數據分析
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ai-chatbot" id="service-ai-chatbot">
+                                            <label class="form-check-label" for="service-ai-chatbot">
+                                                AI 聊天機器人整合網站
+                                            </label>
+                                        </div>
+                                    </div>
+
+                                    <!-- D. 其他 - 右欄 -->
+                                    <div class="col-6">
+                                        <strong class="d-block mb-2 text-primary">D. 其他</strong>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="ui-ux-design" id="service-ui-ux-design">
+                                            <label class="form-check-label" for="service-ui-ux-design">
+                                                UI/UX 設計
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="brand-visual" id="service-brand-visual">
+                                            <label class="form-check-label" for="service-brand-visual">
+                                                品牌視覺
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="other" id="service-other">
+                                            <label class="form-check-label" for="service-other">
+                                                其他 (填寫)
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                                <div class="price-ranger">
+                                    <span>◎預算區間 (非常重要，用來篩選客戶)</span>
+                                  <hr class="border-primary opacity-75" style="border-width: 2px; margin: 0.75rem 0;">
+                                    <p class="text-muted small mb-3">讓客戶直接勾選，避免一堆詢價但沒預算。</p>
+                                    <div class="checked-box-items mt-2 d-flex flex-wrap gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="20000-50000" id="budget-20000-50000">
+                                            <label class="form-check-label" for="budget-20000-50000">
+                                                NT$ 20,000 – 50,000 (基本頁面 / 小案)
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="50000-120000" id="budget-50000-120000">
+                                            <label class="form-check-label" for="budget-50000-120000">
+                                                NT$ 50,000 – 120,000 (中小企業官網)
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="120000-300000" id="budget-120000-300000">
+                                            <label class="form-check-label" for="budget-120000-300000">
+                                                NT$ 120,000 – 300,000 (AI / App 小型系統)
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="300000-800000" id="budget-300000-800000">
+                                            <label class="form-check-label" for="budget-300000-800000">
+                                                NT$ 300,000 – 800,000 (完整系統 / App 開發)
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" value="800000-plus" id="budget-800000-plus">
+                                            <label class="form-check-label" for="budget-800000-plus">
+                                                NT$ 800,000 以上 (企業級 SaaS / 多端系統)
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12 wow fadeInUp mt-4" data-wow-delay=".8" style="visibility: visible;">
+                                    <span>您的訊息</span>
+                                    <div class="form-clt-big form-clt">
+                                        <textarea name="message" id="message" placeholder="請輸入訊息"></textarea>
+                                    </div>
+                                </div>
+                                <div class="form-check mt-3">
+                                    <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault">
+                                    <label class="form-check-label" for="flexCheckDefault">
+                                        勾選此框並同意我們的&nbsp;條款與條件
+                                    </label>
+                                </div>
+                                <div class="contact-btn d-flex align-items-center justify-content-between flex-wrap  mt-4">
+                                    <button type="submit" class="theme-btn black-btn">送出訊息</button>
+
+                                    <div class="infu pt-xxl-0 pt-3">
+                                        <img src="@img('Avatar.png')" alt="">
+                                        <p>與專家會面</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 科技文章 Start -->
+        <section class="blog-wrapper blog-1 section-padding section-bg">
+            <div class="shape">
+                <img class="shape-1" src="@img('new/shape-5-black.png')" alt="">
+                <img class="shape-2" src="@img('new/shape-1.png')" alt="">
+            </div>
+            <div class="container">
+                <div class="section-title text-center">
+                    <div class="sub-title"><span>Tech Articles</span>
+                    </div>
+                    <h2>科技文章</h2>
+                </div>
+                <p class="text-center mt-3">分享網站開發、AI 應用與數位轉型趨勢，幫助企業掌握未來</p>
+                <div class="blog-inner">
+                    <div class="row">
+                        <div class="col-xl-4 col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="200ms">
+                            <div class="single-blog-item">
+                                <div class="image">
+                                    <img src="@img('new/blog01-smaill.png')" alt="網站結合 AI 的優勢">
+                                    <img src="@img('new/blog01-smaill-1.png')" alt="網站結合 AI 的優勢">
+                                </div>
+                                <div class="content">
+                                    <ul>
+                                        <li>
+                                            Technology
+                                        </li>
+                                        <li> <i class="fas fa-circle"></i></li>
+                                        <li>
+                                            2025/09/19
+                                        </li>
+                                    </ul>
+                                    <h3>
+                                        <a href="tech-article01.html">網站結合 AI 的優勢</a>
+                                    </h3>
+                                    <p>
+                                        網站對於企業而言，不再只是單純的「形象展示」，而是銷售與行銷的核心戰場。然而，傳統網站大多屬於靜態資訊...
+                                    </p>
+                                    <a href="tech-article.html" class="link-btn">
+                                        觀看更多內容 <i class="far fa-long-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="400ms">
+                            <div class="single-blog-item">
+                                <div class="image">
+                                    <img src="@img('new/blog02-smaill.png')" alt="APP 結合 AI 的商機">
+                                    <img src="@img('new/blog02-smaill-2.png')" alt="APP 結合 AI 的商機">
+                                </div>
+                                <div class="content">
+                                    <ul>
+                                        <li>
+                                            Technology
+                                        </li>
+                                        <li> <i class="fas fa-circle"></i></li>
+                                        <li>
+                                            2025/09/30
+                                        </li>
+                                    </ul>
+                                    <h3>
+                                        <a href="tech-article02.html">APP 結合 AI 的商機</a>
+                                    </h3>
+                                    <p>
+                                        智慧型手機已成為消費者生活的中心，APP 更是企業與顧客互動的重要渠道。然而，市場上的 APP 競爭激烈，如何脫穎而出？...
+                                    </p>
+                                    <a href="tech-article02.html" class="link-btn">
+                                        觀看更多內容<i class="far fa-long-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4 col-lg-6 col-md-12 wow fadeInUp" data-wow-delay="600ms">
+                            <div class="single-blog-item">
+                                <div class="image">
+                                    <img src="@img('new/blog03-smaill.png')" alt="AI 銷售客服，24小時智慧銷售">
+                                    <img src="@img('new/blog03-smaill-3.png')" alt="AI 銷售客服，24小時智慧銷售">
+                                </div>
+                                <div class="content">
+                                    <ul>
+                                        <li>
+                                            Technology
+                                        </li>
+                                        <li> <i class="fas fa-circle"></i></li>
+                                        <li>
+                                            2025/10/10
+                                        </li>
+                                    </ul>
+                                    <h3>
+                                        <a href="tech-article03.html">AI 銷售客服，24小時智慧銷售</a>
+                                    </h3>
+                                    <p>
+                                        在服務業中，顧客體驗往往決定了品牌口碑與營收表現。醫美診所、餐廳、健身房、教育訓練中心……這些產業每天都需要處…
+                                    </p>
+                                    <a href="tech-article03.html" class="link-btn">
+                                        觀看更多內容 <i class="far fa-long-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Footer Section Start -->
+        <footer class="footer-wrapper section-bg-2  mt-5 text-white">
+            <div class="container">
+                <div class="footer-widgets-1 section-padding ">
+                    <div class="row g-5">
+                        <div class="col-xl-4 col-lg-6 wow fadeInUp" data-wow-delay="200ms">
+                            <div class="single-footer-widget me-xxl-5 pe-xxl-4">
+                                <div class="widget-head">
+                                    <a href="index.html">
+                                        <img src="@img('new/logo-haosenyi-w.png')" alt="logo-img">
+                                    </a>
+                                </div>
+                                <div class="footer-content">
+                                    <h4>好森逸行銷科技有限公司</h4>
+                                    <p class="h6 pt-2">
+                                        我們專注於網站設計、APP應用開發、客製化開發、 AI 智能整合與 SEO 優化，協助企業打造高效、智慧、具競爭力的數位品牌。
+                                    </p>
+                                    </p>
+
+                                    <div class="footer-input border-radius-none">
+                                        <a href="https://lin.ee/hiexw6MF" class="theme-btn black-btn" target="_blank">
+                                            洽詢AI商務服務
+                                        </a>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-2 col-lg-6 wow fadeInUp" data-wow-delay="400ms">
+                            <div class="single-footer-widget ms-xxl-2">
+                                <div class="widget-head">
+                                    <h4>快速導覽</h4>
+                                </div>
+                                <ul class="list-area">
+                                    <li>
+                                        <a href="services.html">
+                                            <i class="fas fa-circle"></i>
+                                            服務核心
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="web-dev.html">
+                                            <i class="fas fa-circle"></i>
+                                            客製網站
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="app-dev.html">
+                                            <i class="fas fa-circle"></i>
+                                            APP開發
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="ai-dev.html">
+                                            <i class="fas fa-circle"></i>
+                                            Ai商業應用
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="contact.html">
+                                            <i class="fas fa-circle"></i>
+                                            聯繫我們
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-6 wow fadeInUp" data-wow-delay="600ms">
+                            <div class="single-footer-widget ms-xxl-4 ps-xxl-3">
+                                <div class="widget-head">
+                                    <h4>科技文章</h4>
+                                </div>
+                                <ul class="list-area">
+                                    <li>
+                                        <a href="tech-article01.html">
+                                            <i class="fas fa-circle"></i>
+                                            網站結合 AI 的優勢
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tech-article02.html"">
+                                            <i class=" fas fa-circle"></i>
+                                            APP 結合 AI 的商機
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tech-article03.html">
+                                            <i class="fas fa-circle"></i>
+                                            AI銷售客服，24小時智慧銷售
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tech-article04.html">
+                                            <i class="fas fa-circle"></i>
+                                            AI 預約功能，讓服務流程更智慧
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="tech-article05.html">
+                                            <i class="fas fa-circle"></i>
+                                            AI + SEO 打造高效行銷新策略
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-lg-6 wow fadeInUp" data-wow-delay="800ms">
+                            <div class="single-footer-widget ms-xxl-3">
+                                <div class="widget-head">
+                                    <h4>聯繫我們</h4>
+                                </div>
+                                <div class="footer-content">
+                                    <div class="contact-info-area">
+                                        <div class="contact">
+                                            <a href="#"><i class="flaticon-email"></i></a>
+                                            <div class="contact-infu">
+                                                <span>
+                                                    Mail Us:
+                                                </span>
+                                                <h5>haosenyi@gmail.com</h5>
+                                            </div>
+                                        </div>
+                                        <div class="contact">
+                                            <a href=""><i class="fal fa-map-marker-alt"></i></a>
+                                            <div class="contact-infu">
+                                                <span>
+                                                    Address:
+                                                </span>
+                                                <h5 class="text-lowercase"> 221新北市汐止區新台五路一段97號27樓之7
+                                                </h5>
+                                            </div>
+                                        </div>
+                                        <div class="contact">
+                                            <a href="#"><i class="fal fa-phone-alt"></i></a>
+                                            <div class="contact-infu">
+                                                <span>
+                                                    Phone:
+                                                </span>
+                                                <h5>(02)7753-8598</h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom section-bg-2">
+                <div class="container">
+                    <div class="footer-bottom-wrapper">
+                        <p class="text-center">
+                            &copy;Copyright 2025 好森逸行銷科技 All Rights Reserved
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+
+
+    <!--<< All JS Plugins >>-->
+    @js('jquery-3.7.1.min.js')
+    <!--<< Jquery ui Js >>-->
+    @js('jquery-ui.js')
+    <!--<< Imagesloaded Js >>-->
+    @js('imagesloaded.min.js')
+    <!--<< Viewport Js >>-->
+    @js('viewport.jquery.js')
+    <!--<< Bootstrap Js >>-->
+    @js('bootstrap.bundle.min.js')
+    <!--<< Gsap Js >>-->
+    @js('gsap/gsap.js')
+    <!--<< Gsap Scroll To Pluging Js >>-->
+    @js('gsap/gsap-scroll-to-plugin.js')
+    <!--<< Gsap Scroll Smoother Js >>-->
+    @js('gsap/gsap-scroll-smoother.js')
+    <!--<< Gsap Scroll Trigger Js >>-->
+    @js('gsap/gsap-scroll-trigger.js')
+    <!--<< Gsap Split Text Js >>-->
+    @js('gsap/gsap-split-text.js')
+    <!--<< Gsap zotect Js >>-->
+    @js('gsap/gsap-zotect.js')
+    <!--<< Nice Select Js >>-->
+    @js('jquery.nice-select.min.js')
+    <!--<< Isotope Js >>-->
+    @js('isotope.js')
+    <!--<< Waypoints Js >>-->
+    @js('jquery.waypoints.js')
+    <!--<< Counterup Js >>-->
+    @js('jquery.counterup.min.js')
+    <!--<< appear Js >>-->
+    @js('jquery.appear.min.js')
+    <!--<< Ajax Js >>-->
+    @js('ajax-mail.js')
+    <!--<< Swiper Slider Js >>-->
+    @js('swiper-bundle.min.js')
+    <!--<< MeanMenu Js >>-->
+    @js('jquery.meanmenu.min.js')
+    <!--<< Magnific Popup Js >>-->
+    @js('jquery.magnific-popup.min.js')
+    <!--<< Wow Animation Js >>-->
+    @js('wow.min.js')
+    <!--<< Main.js >>-->
+    @js('main.js')
+    <script>
+        window.addEventListener('load', function () {
+            ScrollTrigger.refresh(true);
+        });
+
+    </script>
+
+</body>
+
+</html>
