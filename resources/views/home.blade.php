@@ -884,7 +884,7 @@
                                                     <div class="form-check">
                                                         <input class="form-check-input" type="checkbox" value="website-content" id="check-website-content" name="business_type[]">
                                                         <label class="form-check-label" for="check-website-content">
-                                                            資訊內容型網站 (媒體、文章系統)
+                                                            AI 自動銷售網站
                                                         </label>
                                                     </div>
                                                 </div>
